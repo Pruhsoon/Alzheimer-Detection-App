@@ -1,0 +1,59 @@
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Large model files
+models/*.safetensors
+models/*.pth
+models/*.pt
+models/*.bin
+models/*.ckpt
+
+# Large binary files
+*.dll
+*.exe
+*.so
+*.dylib
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp

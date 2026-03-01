@@ -1,0 +1,43 @@
+Input Features Summary:
+1. GENOTYPE Features (6 columns)
+GENOTYPE_2/2
+GENOTYPE_2/3
+GENOTYPE_2/4
+GENOTYPE_3/3
+GENOTYPE_3/4
+GENOTYPE_4/4
+2. CDMEMORY Features (5 columns) - Clinical Dementia: Memory
+CDMEMORY_0.0
+CDMEMORY_0.5
+CDMEMORY_1.0
+CDMEMORY_2.0
+CDMEMORY_3.0
+3. CDORIENT Features (5 columns) - Clinical Dementia: Orientation
+CDORIENT_0.0
+CDORIENT_0.5
+CDORIENT_1.0
+CDORIENT_2.0
+CDORIENT_3.0
+4. CDJUDGE Features (5 columns) - Clinical Dementia: Judgment
+CDJUDGE_0.0
+CDJUDGE_0.5
+CDJUDGE_1.0
+CDJUDGE_2.0
+CDJUDGE_3.0
+5. CDCOMMUN Features (5 columns) - Clinical Dementia: Communication
+CDCOMMUN_0.0
+CDCOMMUN_0.5
+CDCOMMUN_1.0
+CDCOMMUN_2.0
+CDCOMMUN_3.0
+6. CDHOME Features (5 columns) - Clinical Dementia: Home/Hobbies
+CDHOME_0.0
+CDHOME_0.5
+CDHOME_1.0
+CDHOME_2.0
+CDHOME_3.0
+7. CDCARE Features (4 columns) - Clinical Dementia: Personal Care
+CDCARE_0.0
+CDCARE_1.0
+CDCARE_2.0
+CDCARE_3.0
